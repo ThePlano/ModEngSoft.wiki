@@ -1,0 +1,13 @@
+# UC - 13 Realizar cadastro 
+
+| Identificação                                      | UC - 13                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Vender ações|
+|**Atores** <br>| Cliente e B3|
+|**Pré-condição** <br>| Cliente precisa ter ações na carteira|
+|**Pós-condição** <br>| Cliente recebe o valor da venda na conta|                                                   |
+| **Fluxo Principal** |1. Cliente entra em sua carteira de ações<br>2. Cliente seleciona a ação que deseja vender<br>3. Sistema exibe informações sobre a ação como preço atual e gráfico do histórico de valor<br>4. Cliente insere a quantidade de ações que deseja vender e define o tipo de ordem como market order, stop order, limit order, trailing stop order (FS04)<br>5. Sistema mostra o resumo da ordem de venda como o tipo de ordem, a quantidade que está sendo vendida e o preço (FS05)<br>6. Cliente revisa os dados da venda e confirma digitando a senha de transação (FS06)<br>7. Sistema envia um pedido de venda para B3<br> 8. B3 permite pedido de venda (FS08)<br>9. B3 envia autorização de venda para o sistema<br>10. Sistema emite um e-mail ou SMS para o cliente com os dados da transação |
+| **Fluxo Secundário (FS04)**<br> |4.1. Quantidade de ações selecionada pelo  cliente é inválida<br>4.2. Sistema exibe uma mensagem de erro indicando que a quantidade selecionada é inválida<br>4.3. Cliente coloca novamente a quantidade que deseja vender |
+| **Fluxo Secundário (FS05)**<br> |5.1. Erro no tipo de ordem devido a problemas do mercado<br>5.2. Sistema exibe uma mensagem ao cliente mostrando que a ordem selecionada está inválida devido problemas do mercado<br>5.3. Cliente pode escolher outro tipo de ordem, acionar o suporte ou visualizar a definição e características de cada tipo de ordem |
+| **Fluxo Secundário (FS06)**<br> |6.1. Saldo na conta é insuficiente<br>6.2. Sistema exibe uma mensagem de saldo inválido<br>6.3. Cliente deposita mais saldo em sua conta ou volta para a seção de ações para realizar outra compra |
+| **Fluxo Secundário (FS08)**<br> |6.1. Saldo na conta é insuficiente<br>6.2. Sistema exibe uma mensagem de saldo inválido<br>6.3. Cliente deposita mais saldo em sua conta ou volta para a seção de ações para realizar outra compra |
