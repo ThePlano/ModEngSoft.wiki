@@ -58,6 +58,8 @@
 | **Fluxo Principal** |1.O usuário acessara o simulador  <br>2.O usuário terá uma cópia do sistema onde ele pode comprar e vender ativos financeiros, sem gastos para o aprendizado na plataforma|
 | **Fluxo Alternativo**<br> |Não há |
 | **Fluxo de Exceção**<br> |Não existe |
+
+
 # UC - 13 Vender ações 
 
 | Identificação                                      | UC - 13                                                                                                               |
@@ -66,8 +68,32 @@
 |**Atores** <br>| Cliente e B3|
 |**Pré-condição** <br>| Cliente precisa ter ações na carteira|
 |**Pós-condição** <br>| Cliente recebe o valor da venda na conta|                                                   |
-| **Fluxo Principal** |1. Cliente entra em sua carteira de ações<br>2. Cliente seleciona a ação que deseja vender<br>3. Sistema exibe informações sobre a ação como preço atual e gráfico do histórico de valor<br>4. Cliente insere a quantidade de ações que deseja vender e define o tipo de ordem como market order, stop order, limit order, trailing stop order (FS04)<br>5. Sistema mostra o resumo da ordem de venda como o tipo de ordem, a quantidade que está sendo vendida e o preço (FS05)<br>6. Cliente revisa os dados da venda e confirma digitando a senha de transação (FS06)<br>7. Sistema envia um pedido de venda para B3<br> 8. B3 permite pedido de venda (FS08)<br>9. B3 envia autorização de venda para o sistema<br>10. Sistema emite um e-mail ou SMS para o cliente com os dados da transação |
+| **Fluxo Principal** |1. Cliente entra em sua carteira de ações<br>2. Cliente seleciona a ação que deseja vender<br>3. Sistema exibe informações sobre a ação como preço atual e gráfico do histórico de valor<br>4. Cliente insere a quantidade de ações que deseja vender e define o tipo de ordem como market order, stop order, limit order, trailing stop order<br>5. Sistema mostra o resumo da ordem de venda como o tipo de ordem, a quantidade que está sendo vendida e o preço<br>6. Cliente revisa os dados da venda e confirma digitando a senha de transação<br>7. Sistema envia um pedido de venda para B3<br> 8. B3 permite pedido de venda<br>9. B3 envia autorização de venda para o sistema<br>10. Sistema emite um e-mail ou SMS para o cliente com os dados da transação |
 | **Fluxo Alternativo**<br> |Não há |
-| **Fluxo de Exceção**<br> |4e1.1.1. O usuário não finaliza o preenchimento das caixas de texto de acordo com o requisitado<br>4e1.2. O Sistema informa que os dados não foram completamente preenchidos<br>4e1.3. Retorna ao passo 2 do Fluxo Principal<br>5e1.1. O Cliente preenche dados incorretos (e-mail inexistente e/ou senha muito fraca)<br>5e1.2. O Sistema informa que os dados do cliente não condizem com o requerido<br>5e1.3. O Cliente corrige os dados<br>5e1.4. Retorna ao passo 4 do Fluxo Principal  |
+| **Fluxo de Exceção**<br> |4e1.1. Quantidade de ações selecionada pelo cliente é inválida<br>4e1.2. O sistema exibe uma mensagem de erro indicando que a quantidade selecionada é inválida<br>4e1.3. Cliente coloca novamente a quantidade que deseja vender<br>4e2.1. Erro no tipo de ordem devido a problemas do mercado<br>4e2.2. Sistema exibe uma mensagem ao cliente mostrando que a ordem selecionada está inválida devido a problemas do mercado<br>4e2.3. Cliente pode escolher outro tipo de ordem, acionar o suporte ou visualizar a definição e características de cada tipo de ordem
+<br>6e1.1. A senha digitada pelo cliente é inválida<br>6e1.2. Sistema exibe mensagem de senha inválida e permite mais 3 tentativas<br>6e1.3. Cliente digita a senha novamente<br>8e1.1. B3 nega pedido de venda<br>8e1.2. B3 envia mensagem de pedido negado para o sistema<br>8e1.3. Sistema exibe mensagem para o cliente de venda negada<br>8e1.4. Sistema retorna à carteira |
+
+# UC - 14 Comprar ações 
+
+| Identificação                                      | UC - 14                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Comprar ações|
+|**Atores** <br>| Cliente e B3|
+|**Pré-condição** <br>| Cliente precisa ter saldo suficiente na conta|
+|**Pós-condição** <br>| Ações guardadas em sua carteira de ações|                                                   |
+| **Fluxo Principal** |1. Cliente entra na seção de ações<br>2. Cliente seleciona as ações que deseja comprar<br>3. Cliente insere a quantidade de cada ação que deseja comprar<br>4. Sistema exibe o resumo de compra do cliente como a quantidade de ações e o preço de compra de cada ação<br>5. Cliente revisa os dados do resumo de compra e confirma a compra inserindo a senha de transação<br>6. Sistema verifica se há saldo suficiente na conta<br>7. Sistema envia pedido de compra para B3<br> 8. B3 permite compra de ações<br>9. B3 envia autorização de compra para o sistema<br>10. Sistema debita o valor de compra do saldo da conta do cliente<br>11. Sistema emite um e-mail ou SMS com os dados da transação<br>12. Sistema insere as ações que foram compradas na carteira do cliente |
+| **Fluxo Alternativo**<br> |Não há |
+| **Fluxo de Exceção**<br> |4e1.1. Cliente cancela compra antes da confirmação<br>4e1.2. Sistema cancela o processo e retorna para a secção de ações<br>5e1.1. Senha digitada pelo cliente é inválida<br>5e1.2. Sistema exibe mensagem de senha inválida e permite mais 3 tentativas<br>5e1.3. Cliente digita a senha novamente<br>6e1.1. Saldo na conta é insuficiente<br>6e1.2. Sistema exibe uma mensagem de saldo inválido<br>6e1.3. Cliente deposita mais saldo em sua conta ou volta para a seção de ações para realizar outra compra<br>8e1.1. B3 nega pedido de compra<br>8e1.2. B3 envia mensagem de pedido negado para o sistema<br>8e1.3. Sistema exibe mensagem para o cliente de compra negada<br>8e1.4. Sistema retorna à carteira |
 
 
+# UC - 15 Organizar a carteira 
+
+| Identificação                                      | UC - 15                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Organizar a carteira|
+|**Atores** <br>| Cliente|
+|**Pré-condição** <br>| Cliente deve ter ativos em sua carteira|
+|**Pós-condição** <br>| Carteira é atualizada de acordo com as modificações realizadas pelo cliente|                                                   
+| **Fluxo Principal** |1. Cliente acessa sua carteira<br>2. Cliente organiza seus ativos de acordo com sua preferência como por exemplo por tipo de ordem que pretende vender; por tipo de ativo, ações,fundos; ativos que pretende vender; por data de compra<br>3. Sistema exibe as modificações que foram realizadas pelo cliente<br>4. Cliente revisa suas alterações e confirma modificação<br>5. Cliente revisa os dados do resumo de compra e confirma a compra inserindo a senha de transação<br>6. Sistema aplica as modificações na carteira |
+| **Fluxo Alternativo**<br> |Não há |
+| **Fluxo de Exceção**<br> |6e1.1. Cliente cancela as moficações após serem realizadas<br>6e1.2. Sistema retorna a organização anterior à modificação |
