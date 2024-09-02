@@ -1,3 +1,88 @@
+# UC - 01 Realizar Cadastro 
+
+| Identificação                                      | UC - 01 Realizar cadastro                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Realizar cadastro na plataforma|
+|**Atores** <br>| Usuário|
+|**Pré-condição** <br>| Não há|
+|**Pós-condição** <br>| Armazenamento dos dados dos usuários, concedendo acesso a plataforma|                                                   |
+| **Fluxo Principal** |1. O Usuário, adentra a seção de cadastramento<br>2. O sistema irá requisitar os dados do usuário (E-mail, nome, senha, CPF)<br>3. Tempo de espera para aprovar a documentação apresentada (Foto segurando RG)<br>4. Após aprovação, o sistema valida e armazena os dados do usuário<br>5. O Sistema envia uma solicitação de verificação no e-mail do usuário<br>6. O usuário verifica a solicitação no e-mail<br>7. O Sistema recebe a resposta da verificação e confirma o cadastramento do usuário |
+| **Fluxo Alternativo**<br> |2a1.1. Usuário informa dados a partir da conta do Google<br>2a1.2 Retorna ao passo 2 do Fluxo Principal.<br>7a1.1 Permite a modificação de algum dado apresentado anteriormente no cadastro (Email, senha)<br>7a1.2 Retorna ao passo 7 do Fluxo Principal |
+| **Fluxo de Exceção**<br> |2e1.1. O usuário digita um CPF inválido<br>2e1.2. O Sistema informa que o CPF não existe<br>2e1.3. O usuário corrige o CPF<br>2e1.4. Retorna ao passo 2 do Fluxo Principal<br>2e2.1. O usuário não finaliza o preenchimento das caixas de texto de acordo com o requisitado<br>2e2.2. O Sistema informa que os dados não foram completamente preenchidos<br>2e2.3. Retorna ao passo 2 do Fluxo Principal<br>2e1.1. O usuário preenche dados incorretos (e-mail inexistente e/ou senha muito fraca)<br>2e1.2. O Sistema informa que os dados do cliente não condizem com o requerido<br>2e1.3. O usuário corrige os dados<br>2e1.4. Retorna ao passo 2 do Fluxo Principal |
+
+
+# UC - 02 Preencher Perfil
+
+| Identificação                                      | UC - 02 Preencher Perfil                                                                                                              |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Preencher perfil|
+|**Atores** <br>| Usuário|
+|**Pré-condição** <br>| Possuir um cadastro|
+|**Pós-condição** <br>| O usuário terá um perfil característico na plataforma.|                                                   |
+| **Fluxo Principal**<br> |1. O sistema envia uma lista de perguntas a serem preenchidas<br>2. O sistema dita as opções de preenchimento<br>3. O usuário informa seu tipo de perfil (Investidor mais conservador, investidor de risco)<br>4. Usuário informa dados mais específicos (Patrimônio, bens ou imóveis)<br>5. O sistema verifica as credenciais apresentadas, valida e armazena os dados do usuário |
+| **Fluxo Alternativo**<br> |Não há |
+| **Fluxo de Exceção**<br> |2e1.1. O Usuário preenche as informações de uma maneira inadequada<br>2e1.2. O Sistema informa que alguma das informações requeridas está ou estão erradas<br>2e1.3. O usuário corrige as informações apresentadas<br>2e1.4. Retorna ao passo 2 do Fluxo Principal<br>4e1.1. O usuário apresenta valores incoerentes ou ilógicos (Digitar caracteres indevidos: @, $; valores surreais)<br>4e1.2. O sistema indica que uma ou mais informações fornecidas estão incorretas<br>4e1.3. O usuário ajusta as informações fornecidas<br>4e1.4. Retorna ao passo 4 do Fluxo Principal|
+
+# UC - 03 Logar
+
+| Identificação                                      | UC - 03 Logar                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Logar na plataforma|
+|**Atores** <br>| Usuário e Área de Suporte|
+|**Pré-condição** <br>| Possuir um cadastro|
+|**Pós-condição** <br>| O usuário tem acesso a plataforma e aos seus dados pessoais|                                                   |
+| **Fluxo Principal**<br> |1. O usuário acessa a página de login da plataforma<br>2. O sistema informa as opções de acesso<br>3. O usuário informa seus dados (E-mail e senha)<br>4. O sistema verifica as credenciais apresentadas e concede acesso ao cliente |
+| **Fluxo Alternativo**<br> |3a1.1. O usuário acessa a área de cadastro<br>3a1.2. Extensão para o caso de uso UC-01 Realizar Cadastro<br>3a1.3. Retorna ao passo 3 do Fluxo Principal<br>3a2.1. O usuário acessa com a conta do Google<br>3a2.2. Retorna ao passo 4 do Fluxo Principal<br>3a3.1. Alterar senha de usuário pelo e-mail, após identificação ou pela área de suporte (Telefone: “0800”)<br>3a3.2. Retorna ao passo 3 do Fluxo Principal |
+| **Fluxo de Exceção**<br> |3e1.1. Usuário efetua várias tentativas de acesso, porém sem êxito (Senha ou e-mail incorreto)<br>3e1.2. Sistema informa erro de tentativas e bloqueia usuário por 24h<br>3e1.3. Retorna ao passo 2 do Fluxo Principal<br>4e1.1. O Sistema informa que as credenciais estão erradas<br>4e1.2. O usuário corrige os dados das credenciais<br>4e1.3. Retorna ao passo 4 do Fluxo Principal<br>4e2.1. O usuário continua informando as credenciais erradas<br>4e2.2. O Sistema apresenta uma etapa de verificação humana ao cliente |
+
+# UC - 4 Adicionar OC
+
+| Identificação                                      | UC - 4                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Adicionar OC|
+|**Atores** <br>| Cliente, B3 e banco|
+|**Pré-condição** <br>| Ter dinheiro na carteira|
+|**Pós-condição** <br>| OC adicionada|                                                   |
+| **Fluxo Principal** |1. Usuário deve entrar na seção de investimentos<br>2. Usuário deve escolher um ativo de seu interesse de compra<br>3. Usuário deve escolher a quantidade do ativo<br>4. Sistema vai requirir a senha do usuário<br>5. Cliente terá que efetuar o pagamento de acordo com o seu banco, podendo ser por: cartão de crédito/debito, pix ou boleto<br>6. Sistema informa que o pagamento foi realizado e a senha e procede com a compra |
+| **Fluxo Alternativo**<br> |Não há |
+| **Fluxo de Exceção**<br> |4e1.1. Sistema informa que a senha está incorreta e solicita novamente<br> 6e1.1. Sistema informa que o pagamento não foi realizado e reinicia o processo de ordem de compra |
+
+# UC - 5 Modificar OC
+
+| Identificação                                      | UC - 5                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Modificar OC|
+|**Atores** <br>| Cliente e B3|
+|**Pré-condição** <br>| Ter OC na carteira|
+|**Pós-condição** <br>| Disponibilidade para modificar OC|                                                   |
+| **Fluxo Principal** |1. Usuário deve entrar na seção de investimentos e selecionar a seção de OVs e OCs<br>2. Usuário deve confirmar qual OC deseja modificar<br>3. Usuário deve selecionar e modificar a OC de acordo com sua necessidade<br>4. Sistema confirma e aprova as modificações |
+| **Fluxo Alternativo**<br> |Não há |
+| **Fluxo de Exceção**<br> |4e1.1. Sistema apresenta um erro ao modificar a OC<br> 4e1.2. sistema solicita que o usuário refaça o processo de modificação |
+
+
+# UC - 6 Remover OV
+
+| Identificação                                      | UC - 6                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Remover OV|
+|**Atores** <br>| Cliente e B3|
+|**Pré-condição** <br>| Ter uma OV ativa|
+|**Pós-condição** <br>| OV removida|                                                   |
+| **Fluxo Principal** |1. Usuário deve entrar na seção de investimentos<br>2. Usuário deve entrar na seção de investimentos e selecionar a seção de OVs e OCs<br>3. Usuário deve escolher a OV que deseja remover<br>4. Sistema vai requirir a senha do usuário<br>5. Sistema informa que a senha está correta e confirma a remoção |
+| **Fluxo Alternativo**<br> |Não há |
+| **Fluxo de Exceção**<br> |5e1.1. sistema informa que a senha está incorreta e solicita novamente |
+
+# UC - 7 Visualizar status
+
+| Identificação                                      | UC - 7                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| visualizar status|
+|**Atores** <br>| Cliente e B3|
+|**Pré-condição** <br>| Ter OC/OV na carteira|
+|**Pós-condição** <br>| Visualizar status de suas OC/OV|                                                   |
+| **Fluxo Principal** |1. Usuário deve entrar na seção de investimentos e selecionar a seção de OVs e OCs<br>2. Usuário deve confirmar qual OC/OV deseja visualizar o status<br>3. Usuário consegue visualizar todas informações de sua OC/OV escolhida |
+| **Fluxo Alternativo**<br> |Não há |
+| **Fluxo de Exceção**<br> |Não há |
 
 
 # UC - 8 Adicionar OV
