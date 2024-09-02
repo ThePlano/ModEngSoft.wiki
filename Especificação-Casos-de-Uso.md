@@ -70,8 +70,7 @@
 |**Pós-condição** <br>| Cliente recebe o valor da venda na conta|                                                   |
 | **Fluxo Principal** |1. Cliente entra em sua carteira de ações<br>2. Cliente seleciona a ação que deseja vender<br>3. Sistema exibe informações sobre a ação como preço atual e gráfico do histórico de valor<br>4. Cliente insere a quantidade de ações que deseja vender e define o tipo de ordem como market order, stop order, limit order, trailing stop order<br>5. Sistema mostra o resumo da ordem de venda como o tipo de ordem, a quantidade que está sendo vendida e o preço<br>6. Cliente revisa os dados da venda e confirma digitando a senha de transação<br>7. Sistema envia um pedido de venda para B3<br> 8. B3 permite pedido de venda<br>9. B3 envia autorização de venda para o sistema<br>10. Sistema emite um e-mail ou SMS para o cliente com os dados da transação |
 | **Fluxo Alternativo**<br> |Não há |
-| **Fluxo de Exceção**<br> |4e1.1. Quantidade de ações selecionada pelo cliente é inválida<br>4e1.2. O sistema exibe uma mensagem de erro indicando que a quantidade selecionada é inválida<br>4e1.3. Cliente coloca novamente a quantidade que deseja vender<br>4e2.1. Erro no tipo de ordem devido a problemas do mercado<br>4e2.2. Sistema exibe uma mensagem ao cliente mostrando que a ordem selecionada está inválida devido a problemas do mercado<br>4e2.3. Cliente pode escolher outro tipo de ordem, acionar o suporte ou visualizar a definição e características de cada tipo de ordem
-<br>6e1.1. A senha digitada pelo cliente é inválida<br>6e1.2. Sistema exibe mensagem de senha inválida e permite mais 3 tentativas<br>6e1.3. Cliente digita a senha novamente<br>8e1.1. B3 nega pedido de venda<br>8e1.2. B3 envia mensagem de pedido negado para o sistema<br>8e1.3. Sistema exibe mensagem para o cliente de venda negada<br>8e1.4. Sistema retorna à carteira |
+| **Fluxo de Exceção**<br> |4e1.1. Quantidade de ações selecionada pelo cliente é inválida<br>4e1.2. O sistema exibe uma mensagem de erro indicando que a quantidade selecionada é inválida<br>4e1.3. Cliente coloca novamente a quantidade que deseja vender<br>4e2.1. Erro no tipo de ordem devido a problemas do mercado<br>4e2.2. Sistema exibe uma mensagem ao cliente mostrando que a ordem selecionada está inválida devido a problemas do mercado<br>4e2.3. Cliente pode escolher outro tipo de ordem, acionar o suporte ou visualizar a definição e características de cada tipo de ordem<br>6e1.1. A senha digitada pelo cliente é inválida<br>6e1.2. Sistema exibe mensagem de senha inválida e permite mais 3 tentativas<br>6e1.3. Cliente digita a senha novamente<br>8e1.1. B3 nega pedido de venda<br>8e1.2. B3 envia mensagem de pedido negado para o sistema<br>8e1.3. Sistema exibe mensagem para o cliente de venda negada<br>8e1.4. Sistema retorna à carteira |
 
 # UC - 14 Comprar ações 
 
@@ -97,3 +96,16 @@
 | **Fluxo Principal** |1. Cliente acessa sua carteira<br>2. Cliente organiza seus ativos de acordo com sua preferência como por exemplo por tipo de ordem que pretende vender; por tipo de ativo, ações,fundos; ativos que pretende vender; por data de compra<br>3. Sistema exibe as modificações que foram realizadas pelo cliente<br>4. Cliente revisa suas alterações e confirma modificação<br>5. Cliente revisa os dados do resumo de compra e confirma a compra inserindo a senha de transação<br>6. Sistema aplica as modificações na carteira |
 | **Fluxo Alternativo**<br> |Não há |
 | **Fluxo de Exceção**<br> |6e1.1. Cliente cancela as moficações após serem realizadas<br>6e1.2. Sistema retorna a organização anterior à modificação |
+
+
+# UC - 16 Sugerir investimentos
+
+| Identificação                                      | UC - 16                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Sugerir investimentos|
+|**Atores** <br>| Cliente e acessor|
+|**Pré-condição** <br>| Cliente deve estar registrado e ter um perfil de investimento|
+|**Pós-condição** <br>| Cliente recebe sugestões de investimento|                                                   
+| **Fluxo Principal** |1. Cliente acessa a seção de sugestão de investimento<br>2. Cliente escolhe receber ajuda de um acessor da plataforma<br>3. Sistema exibe um chat para o cliente entrar em contato com o acessor<br>4. Acessor responde as dúvidas do cliente e o auxilia de acordo com o seu perfil de investidor |
+| **Fluxo Alternativo**<br> |2a1.1. Cliente opta por receber sugestão rápida de investimento do sistema<br>2a1.2. Sistema exibe os melhores investimentos para o cliente de acordo com o seu perfil de investidor<br>3a1.1. Cliente opta por escolher outro acessor<br>3a1.2. Sistema exibe lista e informações dos acessores disponíveis<br>3a1.3. Cliente escolhe o acessor de sua preferência<br>3a1.4. Sistema exibe um chat para o cliente entrar em contato com o acessor |
+| **Fluxo de Exceção**<br> |Não há |
