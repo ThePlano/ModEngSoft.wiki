@@ -178,9 +178,9 @@
 |**Atores** <br>| Cliente|
 |**Pré-condição** <br>| Cliente deve ter ativos em sua carteira|
 |**Pós-condição** <br>| Carteira é atualizada de acordo com as modificações realizadas pelo cliente|                                                   
-| **Fluxo Principal** |1. Cliente acessa sua carteira<br>2. Cliente organiza seus ativos de acordo com sua preferência como por exemplo por tipo de ordem que pretende vender; por tipo de ativo, ações,fundos; ativos que pretende vender; por data de compra<br>3. Sistema exibe as modificações que foram realizadas pelo cliente<br>4. Cliente revisa suas alterações e confirma modificação<br>5. Cliente revisa os dados do resumo de compra e confirma a compra inserindo a senha de transação<br>6. Sistema aplica as modificações na carteira |
+| **Fluxo Principal** |1. Cliente acessa sua carteira<br>2. Cliente organiza seus ativos de acordo com sua preferência como por exemplo por tipo de ordem que pretende vender; por tipo de ativo, ações,fundos; ativos que pretende vender; por data de compra<br>3. Sistema exibe as modificações que foram realizadas pelo cliente<br>4. Cliente revisa suas alterações e confirma modificação<br>5. Sistema aplica as modificações na carteira |
 | **Fluxo Alternativo**<br> |Não há |
-| **Fluxo de Exceção**<br> |6e1.1. Cliente cancela as moficações após serem realizadas<br>6e1.2. Sistema retorna a organização anterior à modificação |
+| **Fluxo de Exceção**<br> |5e1.1. Cliente cancela as moficações após serem realizadas<br>5e1.2. Sistema retorna a organização anterior à modificação |
 
 
 # UC - 16 Sugerir investimentos
