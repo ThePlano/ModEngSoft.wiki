@@ -25,3 +25,7 @@
 ## 12 - Diagrama de Sequência - Comprar Ações
 <br><br>
 ![Diagrama](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/refs/heads/main/diagrama_sequencia_comprar_acao.png)
+
+## 13 - Diagrama de Sequência - Organizar carteira
+<br><br>
+![Diagrama](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/refs/heads/main/diagrama_sequencia_organizar_carteira.png)
