@@ -6,6 +6,10 @@
 <br><br>
 ![Diagrama](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/refs/heads/main/Diagrama_sequencia_logar.png)
 
+## 4 - Diagrama de Sequência - Adicionar OC/OV
+<br><br>
+![Diagrama](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/refs/heads/main/diagrama_sequencia_adicionar.png)
+
 ## 5 - Diagrama de Sequência - Modificar OC/OV
 <br><br>
 ![Diagrama](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/refs/heads/main/diagrama_sequencia_modificar.png)
