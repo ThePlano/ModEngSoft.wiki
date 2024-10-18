@@ -23,6 +23,7 @@
 | **Fluxo Alternativo**<br> |Não há |
 | **Fluxo de Exceção**<br> |2e1.1. O Usuário preenche as informações de uma maneira inadequada<br>2e1.2. O Sistema informa que alguma das informações requeridas está ou estão erradas<br>2e1.3. O usuário corrige as informações apresentadas<br>2e1.4. Retorna ao passo 2 do Fluxo Principal<br>4e1.1. O usuário apresenta valores incoerentes ou ilógicos (Digitar caracteres indevidos: @, $; valores surreais)<br>4e1.2. O sistema indica que uma ou mais informações fornecidas estão incorretas<br>4e1.3. O usuário ajusta as informações fornecidas<br>4e1.4. Retorna ao passo 4 do Fluxo Principal|
 
+
 # UC - 03 Logar
 
 | Identificação                                      | UC - 03 Logar                                                                                                               |
@@ -35,34 +36,36 @@
 | **Fluxo Alternativo**<br> |3a1.1. O usuário acessa a área de cadastro<br>3a1.2. Extensão para o caso de uso UC-01 Realizar Cadastro<br>3a1.3. Retorna ao passo 3 do Fluxo Principal<br>3a2.1. O usuário acessa com a conta do Google<br>3a2.2. Retorna ao passo 4 do Fluxo Principal<br>3a3.1. Alterar senha de usuário pelo e-mail, após identificação ou pela área de suporte (Telefone: “0800”)<br>3a3.2. Retorna ao passo 3 do Fluxo Principal |
 | **Fluxo de Exceção**<br> |3e1.1. Usuário efetua várias tentativas de acesso, porém sem êxito (Senha ou e-mail incorreto)<br>3e1.2. Sistema informa erro de tentativas e bloqueia usuário por 24h<br>3e1.3. Retorna ao passo 2 do Fluxo Principal<br>4e1.1. O Sistema informa que as credenciais estão erradas<br>4e1.2. O usuário corrige os dados das credenciais<br>4e1.3. Retorna ao passo 4 do Fluxo Principal<br>4e2.1. O usuário continua informando as credenciais erradas<br>4e2.2. O Sistema apresenta uma etapa de verificação humana ao cliente |
 
-# UC - 4 Adicionar OC
 
-| Identificação                                      | UC - 4                                                                                                               |
+# UC - 04 Adicionar OC / OV 
+
+| Identificação                                      | UC - 04                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
-|**Função** <br>| Adicionar OC|
+|**Função** <br>| Adicionar OC/OV|
 |**Atores** <br>| Cliente, B3 e banco|
 |**Pré-condição** <br>| Ter dinheiro na carteira|
-|**Pós-condição** <br>| OC adicionada|                                                   |
-| **Fluxo Principal** |1. Usuário deve entrar na seção de investimentos<br>2. Usuário deve escolher um ativo de seu interesse de compra<br>3. Usuário deve escolher a quantidade do ativo<br>4. Sistema vai requirir a senha do usuário<br>5. Cliente terá que efetuar o pagamento de acordo com o seu banco, podendo ser por: cartão de crédito/debito, pix ou boleto<br>6. Sistema informa que o pagamento foi realizado e a senha e procede com a compra |
-| **Fluxo Alternativo**<br> |Não há |
+|**Pós-condição** <br>| OC/OV adicionada|                                                   |
+| **Fluxo Principal** |1. Usuário deve entrar na seção de investimentos<br>2. Usuário deve escolher um ativo de seu interesse de compra/venda<br>3. Usuário deve escolher a quantidade do ativo<br>4. Sistema vai requirir a senha do usuário<br>5. Cliente terá que efetuar o pagamento de acordo com o seu banco, podendo ser por: cartão de crédito/debito, pix ou boleto<br>6. Sistema informa que o pagamento foi realizado e a senha e procede com a compra |
+| **Fluxo Alternativo**<br> |5a1.1 Cliente recebe dados da venda<br>5a1.2 Valor da venda é depositado no saldo do cliente |
 | **Fluxo de Exceção**<br> |4e1.1. Sistema informa que a senha está incorreta e solicita novamente<br> 6e1.1. Sistema informa que o pagamento não foi realizado e reinicia o processo de ordem de compra |
 
-# UC - 5 Modificar OC
 
-| Identificação                                      | UC - 5                                                                                                               |
+# UC - 05 Modificar OC / OV
+
+| Identificação                                      | UC - 05                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
-|**Função** <br>| Modificar OC|
+|**Função** <br>| Modificar OC/OV|
 |**Atores** <br>| Cliente e B3|
-|**Pré-condição** <br>| Ter OC na carteira|
-|**Pós-condição** <br>| Disponibilidade para modificar OC|                                                   |
-| **Fluxo Principal** |1. Usuário deve entrar na seção de investimentos e selecionar a seção de OVs e OCs<br>2. Usuário deve confirmar qual OC deseja modificar<br>3. Usuário deve selecionar e modificar a OC de acordo com sua necessidade<br>4. Sistema confirma e aprova as modificações |
+|**Pré-condição** <br>| Ter OC/OV na carteira|
+|**Pós-condição** <br>| Disponibilidade para modificar OC/OV|                                                   |
+| **Fluxo Principal** |1. Usuário deve entrar na seção de investimentos e selecionar a seção de OVs e OCs<br>2. Usuário deve confirmar qual OC/OV deseja modificar<br>3. Usuário deve selecionar e modificar a OC/OV de acordo com sua necessidade<br>4. Sistema confirma e aprova as modificações |
 | **Fluxo Alternativo**<br> |Não há |
-| **Fluxo de Exceção**<br> |4e1.1. Sistema apresenta um erro ao modificar a OC<br> 4e1.2. sistema solicita que o usuário refaça o processo de modificação |
+| **Fluxo de Exceção**<br> |4e1.1. Sistema apresenta um erro ao modificar a OC/OV<br> 4e1.2. Sistema solicita que o usuário refaça o processo de modificação |
 
 
-# UC - 6 Remover OV
+# UC - 06 Remover OV
 
-| Identificação                                      | UC - 6                                                                                                               |
+| Identificação                                      | UC - 06                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 |**Função** <br>| Remover OV|
 |**Atores** <br>| Cliente e B3|
@@ -72,9 +75,10 @@
 | **Fluxo Alternativo**<br> |Não há |
 | **Fluxo de Exceção**<br> |5e1.1. sistema informa que a senha está incorreta e solicita novamente |
 
-# UC - 7 Visualizar status
 
-| Identificação                                      | UC - 7                                                                                                               |
+# UC - 07 Visualizar status
+
+| Identificação                                      | UC - 07                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 |**Função** <br>| visualizar status|
 |**Atores** <br>| Cliente e B3|
@@ -85,34 +89,9 @@
 | **Fluxo de Exceção**<br> |Não há |
 
 
-# UC - 8 Adicionar OV
+# UC - 08 Visualizar histórico 
 
-| Identificação                                      | UC - 8                                                                                                               |
-| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
-|**Função** <br>| Adicionar OV|
-|**Atores** <br>| Cliente e B3|
-|**Pré-condição** <br>| Ter ativo financeiro na carteira|
-|**Pós-condição** <br>| OV adicionada|                                                   |
-| **Fluxo Principal** |1.  O usuário deve entrar na seção de investimentos<br>2.  O usuário deve escolher um ativo presente na sua carteira<br>3. O usuário deve escolher a quantidade do ativo e o valor de sua venda por unidade<br>4. O sistema vai requirir a senha do usuário<br>5. O sistema aceita a senha e aguarda pelos valores anunciados <br>6. O sistema monitora o valor na B3 dos ativos, quando o valor estiver no qual o usuário definiu haverá uma solicitação para a venda na B3<br>|
-| **Fluxo Alternativo**<br> |Não há |
-| **Fluxo de Exceção**<br> |e4.1. O sistema apresenta um erro sobre a senha digitada e solicita tentar novamente |
-
-
-# UC -9 Modificar OV 
-
-| Identificação                                      | UC - 9                                                                                                               |
-| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
-|**Função** <br>| Modificar OV|
-|**Atores** <br>| Cliente e B3|
-|**Pré-condição** <br>| Ter OV na carteira|
-|**Pós-condição** <br>| |                                                   |
-| **Fluxo Principal** |1. O usuário deve entrar na seção de investimentos e selecionar a seção de OVs e OCs<br>2. O usuário deve confirmar qual OV deseja modificar<br>3. O usuário deve selecionar e modificar o valor dos ativos, assim como sua quantidade<br>4. O sistema pede a senha ao usuário <br>5. O sistema modifica o valor e monitora na B3 a partir do novo valor<br>6. Cliente revisa os dados da venda e confirma digitando a senha de transação (FS06)<br>7. Sistema envia um pedido de venda para B3<br> 8. B3 permite pedido de venda (FS08)<br>9. B3 envia autorização de venda para o sistema<br>10. Sistema emite um e-mail ou SMS para o cliente com os dados da transação || **Fluxo Alternativo**<br> |3.1 O sistema apresenta um aviso que o valor de venda é o preço de mercado e caso o usuário continueocorrera uma venda instantânea  <br>3.2 O sistema solicita a senha do usuário e faz o OV <br>|
-| **Fluxo de Exceção**<br> |E 3.1.O sistema apresenta um erro ao modificar a quantidade para um valor não presente em sua conta<br>E 3.1.O sistema solicita que o usuário redigite a quantidade de ativos para a venda <br>E4.1 O sistema apresenta erro e pede a digitação da senha  <br>|
-|
-
-# UC - 10 Visualizar histórico 
-
-| Identificação                                      | UC - 10                                                                                                               |
+| Identificação                                      | UC - 08                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 |**Função** <br>| Visualizar histórico|
 |**Atores** <br>| Cliente |
@@ -121,9 +100,11 @@
 | **Fluxo Principal** |1.O usuário deve entrar na seção de histórico de investimentos <br>2.O usuário terá a opção de filtrar seus ativos, por tipo, por quantidade ou/e valor. <br>3.O sistema retorna a partir dos filtros selecionados <br>|
 | **Fluxo Alternativo**<br> |sem fluxo|
 | **Fluxo de Exceção**<br> |e3.1O Filtro pode resultar em nenhum ativo  <br>|
-# UC - 11 Criar Alerta 
 
-| Identificação                                      | UC - 11                                                                                                               |
+
+# UC - 09 Criar Alerta 
+
+| Identificação                                      | UC - 09                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 |**Função** <br>| Criar Alerta|
 |**Atores** <br>| Cliente e B3|
@@ -132,9 +113,11 @@
 | **Fluxo Principal** |1.O usuário deve entrar na seção de investimentos  <br>2.O usuário deve selecionar o tipo de ativo financeiro<br>3.O usuário pode criar um aviso a partir do ativo selecionado, podendo escolher um alertar com opções de aumento porcentual de valor, valor, compra e venda de quantidades. <br>4.O sistema vai monitorar os preços dos ativos na B3 apresentara um alerta quando o valor do ativo escolhido ocorrer |
 | **Fluxo Alternativo**<br> |Não há |
 | **Fluxo de Exceção**<br> |E3.1O Sistema apresentara um erro caso o tipo de alerta já ter sido feito anteriormente|
-# UC - 12 Simular home broker
 
-| Identificação                                      | UC - 12                                                                                                               |
+
+# UC - 10 Simular home broker
+
+| Identificação                                      | UC - 10                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 |**Função** <br>| Vender ações|
 |**Atores** <br>| Cliente|
@@ -145,9 +128,9 @@
 | **Fluxo de Exceção**<br> |Não existe |
 
 
-# UC - 13 Vender ações 
+# UC - 11 Vender ações 
 
-| Identificação                                      | UC - 13                                                                                                               |
+| Identificação                                      | UC - 11                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 |**Função** <br>| Vender ações|
 |**Atores** <br>| Cliente e B3|
@@ -157,9 +140,10 @@
 | **Fluxo Alternativo**<br> |Não há |
 | **Fluxo de Exceção**<br> |4e1.1. Quantidade de ações selecionada pelo cliente é inválida<br>4e1.2. O sistema exibe uma mensagem de erro indicando que a quantidade selecionada é inválida<br>4e1.3. Cliente coloca novamente a quantidade que deseja vender<br>4e2.1. Erro no tipo de ordem devido a problemas do mercado<br>4e2.2. Sistema exibe uma mensagem ao cliente mostrando que a ordem selecionada está inválida devido a problemas do mercado<br>4e2.3. Cliente pode escolher outro tipo de ordem, acionar o suporte ou visualizar a definição e características de cada tipo de ordem<br>6e1.1. A senha digitada pelo cliente é inválida<br>6e1.2. Sistema exibe mensagem de senha inválida e permite mais 3 tentativas<br>6e1.3. Cliente digita a senha novamente<br>8e1.1. B3 nega pedido de venda<br>8e1.2. B3 envia mensagem de pedido negado para o sistema<br>8e1.3. Sistema exibe mensagem para o cliente de venda negada<br>8e1.4. Sistema retorna à carteira |
 
-# UC - 14 Comprar ações 
 
-| Identificação                                      | UC - 14                                                                                                               |
+# UC - 12 Comprar ações 
+
+| Identificação                                      | UC - 12                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 |**Função** <br>| Comprar ações|
 |**Atores** <br>| Cliente e B3|
@@ -170,9 +154,9 @@
 | **Fluxo de Exceção**<br> |4e1.1. Cliente cancela compra antes da confirmação<br>4e1.2. Sistema cancela o processo e retorna para a secção de ações<br>5e1.1. Senha digitada pelo cliente é inválida<br>5e1.2. Sistema exibe mensagem de senha inválida e permite mais 3 tentativas<br>5e1.3. Cliente digita a senha novamente<br>6e1.1. Saldo na conta é insuficiente<br>6e1.2. Sistema exibe uma mensagem de saldo inválido<br>6e1.3. Cliente deposita mais saldo em sua conta ou volta para a seção de ações para realizar outra compra<br>8e1.1. B3 nega pedido de compra<br>8e1.2. B3 envia mensagem de pedido negado para o sistema<br>8e1.3. Sistema exibe mensagem para o cliente de compra negada<br>8e1.4. Sistema retorna à carteira |
 
 
-# UC - 15 Organizar a carteira 
+# UC - 13 Organizar a carteira 
 
-| Identificação                                      | UC - 15                                                                                                               |
+| Identificação                                      | UC - 13                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 |**Função** <br>| Organizar a carteira|
 |**Atores** <br>| Cliente|
@@ -183,9 +167,9 @@
 | **Fluxo de Exceção**<br> |5e1.1. Cliente cancela as moficações após serem realizadas<br>5e1.2. Sistema retorna a organização anterior à modificação |
 
 
-# UC - 16 Sugerir investimentos
+# UC - 14 Sugerir investimentos
 
-| Identificação                                      | UC - 16                                                                                                               |
+| Identificação                                      | UC - 14                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 |**Função** <br>| Sugerir investimentos|
 |**Atores** <br>| Cliente e acessor|
